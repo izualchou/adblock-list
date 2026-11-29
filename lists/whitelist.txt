@@ -545,7 +545,6 @@ d1p0vowokmovqz.cloudfront.net
 d1p3zboe6tz3yy.cloudfront.net
 d1p7elpjrt6qav.cloudfront.net
 d1p7gp5w97u7t7.cloudfront.net
-d1pb91e5frs837.cloudfront.net
 d1pdf4c3hchi80.cloudfront.net
 d1pg391qb4gheb.cloudfront.net
 d1piupybsgr6dr.cloudfront.net
@@ -985,7 +984,6 @@ d2i4wzwe8j1np9.cloudfront.net
 d2i55s0cnk529c.cloudfront.net
 d2i5pngfrazn5t.cloudfront.net
 d2ibu2ug0mt5qp.cloudfront.net
-d2ichgn6omvugs.cloudfront.net
 d2idmzrhlqydr.cloudfront.net
 d2ieqaiwehnqqp.cloudfront.net
 d2ier523in7agz.cloudfront.net
@@ -1254,7 +1252,6 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
-d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
@@ -2374,7 +2371,6 @@ measure.microsoft.com
 measure.office.com.akamaized.net
 mercury.akamaized.net
 metrics-config.icloud.com
-metrics-posts-api.global.ssl.fastly.net
 metrics.apple.com
 metrics.icloud.com
 microsoft.com
