@@ -879,6 +879,7 @@ d2b7n13v8adl6f.cloudfront.net
 d2bbq3twedfo2f.cloudfront.net
 d2bkkt3kqfmyo0.cloudfront.net
 d2bnxibecyz4h5.cloudfront.net
+d2brc35ftammet.cloudfront.net
 d2bs5vtcw2lxsv.cloudfront.net
 d2bvfdz3bljcfk.cloudfront.net
 d2bxqnokimz7h9.cloudfront.net
@@ -984,6 +985,7 @@ d2i4wzwe8j1np9.cloudfront.net
 d2i55s0cnk529c.cloudfront.net
 d2i5pngfrazn5t.cloudfront.net
 d2ibu2ug0mt5qp.cloudfront.net
+d2ichgn6omvugs.cloudfront.net
 d2idmzrhlqydr.cloudfront.net
 d2ieqaiwehnqqp.cloudfront.net
 d2ier523in7agz.cloudfront.net
@@ -1167,6 +1169,7 @@ d2t63xuowhr5jl.cloudfront.net
 d2t72ftdissnrr.cloudfront.net
 d2t77mnxyo7adj.cloudfront.net
 d2t7a3zbo166a9.cloudfront.net
+d2t953dxm5i0o5.cloudfront.net
 d2taktuuo4oqx.cloudfront.net
 d2tbszkvx1p56e.cloudfront.net
 d2tc1zttji8e3a.cloudfront.net
@@ -1252,6 +1255,7 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
+d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
@@ -1321,6 +1325,7 @@ d33bakhpv0qxhf.cloudfront.net
 d33f51dyacx7bd.cloudfront.net
 d33fc9uy0cnxl9.cloudfront.net
 d33gmheck9s2xl.cloudfront.net
+d33nsm68smer6r.cloudfront.net
 d33nui33dvl0el.cloudfront.net
 d33otidwg56k90.cloudfront.net
 d33s3ffr7fotas.cloudfront.net
@@ -1400,6 +1405,7 @@ d38nbbai6u794i.cloudfront.net
 d38psrni17bvxu.cloudfront.net
 d38rrxgee6j9l3.cloudfront.net
 d390icj1ta4x0p.cloudfront.net
+d3932137p5ikt7.cloudfront.net
 d39619tdxn6mhj.cloudfront.net
 d396osuty6rfec.cloudfront.net
 d399jvos5it4fl.cloudfront.net
@@ -1918,7 +1924,6 @@ de8of677fyt0b.cloudfront.net
 dea9webxhb7gu.cloudfront.net
 debojuagug1sf.cloudfront.net
 def30qw5ks4uw.cloudfront.net
-default27061330-a.akamaihd.net
 defppmasu35cw.cloudfront.net
 deguxtdhf6d01.cloudfront.net
 deisd5o6v8rgq.cloudfront.net
@@ -2102,6 +2107,7 @@ doh.dns.apple.com
 doinntz6jwzoh.cloudfront.net
 dojx47ab4dyxi.cloudfront.net
 dojy0dg181308.cloudfront.net
+dokl0y9joez4p.cloudfront.net
 dokzl8xhmt1x7.cloudfront.net
 doo6pwib3qngu.cloudfront.net
 doo9gpa5xdov2.cloudfront.net
@@ -2113,6 +2119,7 @@ dp5qmbj8av6xf.cloudfront.net
 dp64mxip2za0c.cloudfront.net
 dp94m8xzwqsjk.cloudfront.net
 dpb3g4kqr8xz.cloudfront.net
+dpbfm6h358sh7.cloudfront.net
 dpd9yiocsyy6p.cloudfront.net
 dpena-fm-web-analytics.preview.developers.cloudflare.com
 dpeqm8xv96fuc.cloudfront.net
@@ -2355,8 +2362,6 @@ kmwatsonc.telemetry.microsoft.com
 launch.apple.com
 lbstatic-a.akamaihd.net
 lgforbes.akamaized.net
-lkysearchds1503-a.akamaihd.net
-lkysearchex01269-a.akamaihd.net
 llhls-aka.livetech.shopee.co.id.akamaized.net
 llhls-aka.livetech.shopee.co.th.akamaized.net
 llhls-aka.livetech.shopee.com.my.akamaized.net
@@ -2427,7 +2432,6 @@ proxy.advp.apple.com
 pushtoast-a.akamaihd.net
 pxlclnmdecom-a.akamaihd.net
 pxlgnpgecom-a.akamaihd.net
-pxlscvwe-a.akamaihd.net
 qnajplxtvz-a.akamaihd.net
 qsearch-a.akamaihd.net
 query.prod.cms.rt.microsoft.com
@@ -2604,31 +2608,6 @@ www.d128wldt9dh6cv.cloudfront.net
 www.d15voiknbupdf5.cloudfront.net
 www.d1t0y44clmni6x.cloudfront.net
 www.youtube.com
-wwwbrowsemarknet-a.akamaihd.net
-wwwbrowsestudioc-a.akamaihd.net
-wwwdiamondatanet-a.akamaihd.net
-wwwframeddisplay-a.akamaihd.net
-wwwgatesnapperco-a.akamaihd.net
-wwwgetmyprimaryr-a.akamaihd.net
-wwwgreygraybiz-a.akamaihd.net
-wwwholdingmypage-a.akamaihd.net
-wwwjumpflipnet-a.akamaihd.net
-wwwlemurleapinfo-a.akamaihd.net
-wwwlinkswiftco-a.akamaihd.net
-wwwluckyleapnet-a.akamaihd.net
-wwwnetcrawlinfo-a.akamaihd.net
-wwwplurpushnet-a.akamaihd.net
-wwwqualitinknet-a.akamaihd.net
-wwwreversepageco-a.akamaihd.net
-wwwrightsurfinfo-a.akamaihd.net
-wwwsecretsaucebi-a.akamaihd.net
-wwwsquirrelwebor-a.akamaihd.net
-wwwsurftasticnet-a.akamaihd.net
-wwwtechgilenet-a.akamaihd.net
-wwwtrolatuntco-a.akamaihd.net
-wwwttessabnet-a.akamaihd.net
-wwwuseclearthink-a.akamaihd.net
-wwwwhilokiinet-a.akamaihd.net
 xgapromomanager-pa.googleapis.com
 youtube.com
 ytimg.com
