@@ -425,6 +425,7 @@ d1i4rchxg0yau7.cloudfront.net
 d1i64ia3gj0ol1.cloudfront.net
 d1i76h1c9mme1m.cloudfront.net
 d1i8fllfxd0naw.cloudfront.net
+d1idn6hhi7wb27.cloudfront.net
 d1ieffz9zqrn09.cloudfront.net
 d1igp3oop3iho5.cloudfront.net
 d1igvjcl1gjs62.cloudfront.net
@@ -851,6 +852,7 @@ d28wlxclbkz49x.cloudfront.net
 d28xpw6kh69p7p.cloudfront.net
 d28y0kgqlw9ulu.cloudfront.net
 d28y1vh96kr872.cloudfront.net
+d28zyuve5ft9dj.cloudfront.net
 d2906506rwyvg2.cloudfront.net
 d29bsjuqfmjd63.cloudfront.net
 d29dbajta0the9.cloudfront.net
@@ -1254,7 +1256,6 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
-d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
@@ -1392,6 +1393,7 @@ d37tb4r0t9g99j.cloudfront.net
 d37unsldgykj8z.cloudfront.net
 d37wv0jcbxps3l.cloudfront.net
 d37xvfvxl95pq8.cloudfront.net
+d37zr0io1n6err.cloudfront.net
 d38190um0l9h9v.cloudfront.net
 d388cbecyo4yoc.cloudfront.net
 d38b9p5p6tfonb.cloudfront.net
@@ -1990,6 +1992,7 @@ di2xwvxz1jrvu.cloudfront.net
 diagnostics.googleapis.com
 diagnostics.support.microsoft.com
 dic9vgwbkxd8r.cloudfront.net
+dieyw83levyc2.cloudfront.net
 dihutyaiafuhr.cloudfront.net
 dil4q0t0blrf8.cloudfront.net
 dilvyi2h98h1q.cloudfront.net
@@ -2018,6 +2021,7 @@ dk4w74mt6naf3.cloudfront.net
 dk57sacpbi4by.cloudfront.net
 dk9ps7goqoeef.cloudfront.net
 dkbogvpt0vowq.cloudfront.net
+dkdi62c415jru.cloudfront.net
 dkgp834o9n8xl.cloudfront.net
 dkm6b5q0h53z4.cloudfront.net
 dknnlu3s1bnz7.cloudfront.net
@@ -2424,7 +2428,6 @@ play-services-telemetry.googleapis.com
 pmdipads-a.akamaihd.net
 pnekru6pxrum-a.akamaihd.net
 prd-usw2-requestattribution-iad.apple.com
-preview-kmkonline.akamaized.net
 prod.appnexus.map.fastly.net
 protectsurf-a.akamaihd.net
 proxy-skadnetwork.apple.com
@@ -2606,6 +2609,7 @@ www.bingads.microsoft.com
 www.d128wldt9dh6cv.cloudfront.net
 www.d15voiknbupdf5.cloudfront.net
 www.d1t0y44clmni6x.cloudfront.net
+www.d37zr0io1n6err.cloudfront.net
 www.youtube.com
 xgapromomanager-pa.googleapis.com
 youtube.com
