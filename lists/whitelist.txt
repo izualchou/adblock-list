@@ -167,7 +167,6 @@ d11zevc9a5598r.cloudfront.net
 d1225795gabrip.cloudfront.net
 d126kahie2ogx0.cloudfront.net
 d127s3e8wcl3q6.cloudfront.net
-d128wldt9dh6cv.cloudfront.net
 d12bql71awc8k.cloudfront.net
 d12czbu0tltgqq.cloudfront.net
 d12dky1jzngacn.cloudfront.net
@@ -1256,6 +1255,7 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
+d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
@@ -1992,7 +1992,6 @@ di2xwvxz1jrvu.cloudfront.net
 diagnostics.googleapis.com
 diagnostics.support.microsoft.com
 dic9vgwbkxd8r.cloudfront.net
-dieyw83levyc2.cloudfront.net
 dihutyaiafuhr.cloudfront.net
 dil4q0t0blrf8.cloudfront.net
 dilvyi2h98h1q.cloudfront.net
@@ -2417,7 +2416,6 @@ ogads-pa.googleapis.com
 outbrain.map.fastly.net
 partiality.itunes.apple.com
 paypal.com
-pedro-2025-03-17-update-sec-analytics-labels.preview.developers.cloudflare.com
 performanceparameters.googleapis.com
 pf.events.data.microsoft.com
 phonesubmissions.apple.com
@@ -2606,7 +2604,6 @@ win8.ipv6.microsoft.com
 windowsupdate.com
 wkxppshj-qx.global.ssl.fastly.net
 www.bingads.microsoft.com
-www.d128wldt9dh6cv.cloudfront.net
 www.d15voiknbupdf5.cloudfront.net
 www.d1t0y44clmni6x.cloudfront.net
 www.d37zr0io1n6err.cloudfront.net
