@@ -154,6 +154,7 @@ d1180od816jent.cloudfront.net
 d1198dzygjftam.cloudfront.net
 d11bdev7tcn7wh.cloudfront.net
 d11enq2rymy0yl.cloudfront.net
+d11ga0or3njg1c.cloudfront.net
 d11hjbdxxtogg5.cloudfront.net
 d11kp34sgosvfa.cloudfront.net
 d11lt3e1lizkg0.cloudfront.net
@@ -880,6 +881,7 @@ d2b7n13v8adl6f.cloudfront.net
 d2bbq3twedfo2f.cloudfront.net
 d2bkkt3kqfmyo0.cloudfront.net
 d2bnxibecyz4h5.cloudfront.net
+d2bqow4fb67vs2.cloudfront.net
 d2brc35ftammet.cloudfront.net
 d2bs5vtcw2lxsv.cloudfront.net
 d2bvfdz3bljcfk.cloudfront.net
@@ -985,7 +987,6 @@ d2i4wzwe8j1np9.cloudfront.net
 d2i55s0cnk529c.cloudfront.net
 d2i5pngfrazn5t.cloudfront.net
 d2ibu2ug0mt5qp.cloudfront.net
-d2ichgn6omvugs.cloudfront.net
 d2idmzrhlqydr.cloudfront.net
 d2ieqaiwehnqqp.cloudfront.net
 d2ier523in7agz.cloudfront.net
@@ -1641,6 +1642,7 @@ d3owq2fdwtdp2j.cloudfront.net
 d3oxtn1x3b8d7i.cloudfront.net
 d3oy68whu51rnt.cloudfront.net
 d3oyytf0n6db9a.cloudfront.net
+d3p0gayswgyxdw.cloudfront.net
 d3p260grk3npik.cloudfront.net
 d3p27nzp3rc51k.cloudfront.net
 d3p2b5qewrnsyv.cloudfront.net
@@ -1980,7 +1982,6 @@ dhcmni6m2kkyw.cloudfront.net
 dhgxl8qk9zgzr.cloudfront.net
 dhgywazgeek0d.cloudfront.net
 dhhpirx4zkghu.cloudfront.net
-dhn394959unvi.cloudfront.net
 dhpikd1t89arn.cloudfront.net
 dhqbrvplips7x.cloudfront.net
 dhrhzii89gpwo.cloudfront.net
@@ -2289,6 +2290,7 @@ eu-ic3.events.data.microsoft.com
 eu-mobile.events.data.microsoft.com
 eu-office.events.data.microsoft.com
 eu-r-mobile.events.data.microsoft.com
+eu-r-office.events.data.microsoft.com
 eu-r-teams.events.data.microsoft.com
 eu-teams.events.data.microsoft.com
 eu-watsonc.events.data.microsoft.com
@@ -2345,7 +2347,6 @@ ieonline.microsoft.com
 ieonlinews.microsoft.com
 imasdk.googleapis.com
 in-mobile.events.data.microsoft.com
-includemodal.global.ssl.fastly.net
 infinitedata-pa.googleapis.com
 ingest.sentry.io
 inmobisdk-a.akamaihd.net
@@ -2413,6 +2414,7 @@ office-c.events.data.microsoft.com
 office-g.events.data.microsoft.com
 office.events.data.microsoft.com
 ogads-pa.googleapis.com
+osm-ads-aka.delivery.roku.com.akamaized.net
 outbrain.map.fastly.net
 partiality.itunes.apple.com
 paypal.com
@@ -2426,6 +2428,7 @@ play-services-telemetry.googleapis.com
 pmdipads-a.akamaihd.net
 pnekru6pxrum-a.akamaihd.net
 prd-usw2-requestattribution-iad.apple.com
+preview-kmkonline.akamaized.net
 prod.appnexus.map.fastly.net
 protectsurf-a.akamaihd.net
 proxy-skadnetwork.apple.com
@@ -2483,6 +2486,7 @@ rtxpx-a.akamaihd.net
 rvzr-a.akamaihd.net
 s-v6exp1-v4.metric.gstatic.com
 s2.youtube.com
+sales.supportmetrics.apple.com
 searchads.apple.com
 searchlabspartnerservice-pa.googleapis.com
 securemetrics.apple.com
