@@ -1174,6 +1174,7 @@ d2t953dxm5i0o5.cloudfront.net
 d2taktuuo4oqx.cloudfront.net
 d2tbszkvx1p56e.cloudfront.net
 d2tc1zttji8e3a.cloudfront.net
+d2te5kruq0pvbl.cloudfront.net
 d2te7d3w6eiv42.cloudfront.net
 d2tgfbvjf3q6hn.cloudfront.net
 d2tha2b8l1annb.cloudfront.net
@@ -2168,7 +2169,6 @@ ds8v3gllwhqrf.cloudfront.net
 dsb6jelx4yhln.cloudfront.net
 dsbahmgppc0j4.cloudfront.net
 dscex7u1h4a9a.cloudfront.net
-dscrutpyu4zff.cloudfront.net
 dsghhbqey6ytg.cloudfront.net
 dsh1ct2zrfakt.cloudfront.net
 dsh7ky7308k4b.cloudfront.net
@@ -2578,6 +2578,7 @@ uz-analysis.akamaized.net
 v10.vortex-win.data.microsoft.com
 v10c.events.data.microsoft.com
 v20.vortex-win.data.microsoft.com
+vessel-metrics-ingest.g.apple.com
 vkcdnservice.appspot.com.storage.googleapis.com
 vop-yahoo.akamaized.net
 vortex-sandbox.data.microsoft.com
