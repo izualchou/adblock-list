@@ -42,8 +42,6 @@ alpha.telemetry.microsoft.com
 amplitude.map.fastly.net
 analytics.googleapis.com
 analytics.pstnhub.microsoft.com
-analytics.youtube.com
-analytics2-2-meride-tv.akamaized.net
 analytics2-3-meride-tv.akamaized.net
 analytics2-meride-tv.akamaized.net
 analyticsadmin.googleapis.com
@@ -488,7 +486,6 @@ d1mar6i7bkj1lr.cloudfront.net
 d1mbgf0ge24riu.cloudfront.net
 d1mbihpm2gncx7.cloudfront.net
 d1mcwmzol446xa.cloudfront.net
-d1mgcpums0qvsa.cloudfront.net
 d1mgu8uq9tc68.cloudfront.net
 d1mib12jcgwmnv.cloudfront.net
 d1mikxzr3lp4va.cloudfront.net
@@ -871,7 +868,6 @@ d2a4qm4se0se0m.cloudfront.net
 d2a80scaiwzqau.cloudfront.net
 d2a945og79nayl.cloudfront.net
 d2a99ncvgwfx20.cloudfront.net
-d2adpaynhf6x63.cloudfront.net
 d2allek1za3zyr.cloudfront.net
 d2au4l2o128joe.cloudfront.net
 d2b12e9gh7m9il.cloudfront.net
@@ -987,6 +983,7 @@ d2i4wzwe8j1np9.cloudfront.net
 d2i55s0cnk529c.cloudfront.net
 d2i5pngfrazn5t.cloudfront.net
 d2ibu2ug0mt5qp.cloudfront.net
+d2ichgn6omvugs.cloudfront.net
 d2idmzrhlqydr.cloudfront.net
 d2ieqaiwehnqqp.cloudfront.net
 d2ier523in7agz.cloudfront.net
@@ -1364,7 +1361,6 @@ d361oi6ppvq2ym.cloudfront.net
 d362plazjjo29c.cloudfront.net
 d36cz9buwru1tt.cloudfront.net
 d36e0jkwnyz61b.cloudfront.net
-d36eyd5j1kt1m6.cloudfront.net
 d36gnquzy6rtyp.cloudfront.net
 d36mpcpuzc4ztk.cloudfront.net
 d36nbgnuno71tn.cloudfront.net
@@ -1407,7 +1403,6 @@ d38nbbai6u794i.cloudfront.net
 d38psrni17bvxu.cloudfront.net
 d38rrxgee6j9l3.cloudfront.net
 d390icj1ta4x0p.cloudfront.net
-d3932137p5ikt7.cloudfront.net
 d39619tdxn6mhj.cloudfront.net
 d396osuty6rfec.cloudfront.net
 d399jvos5it4fl.cloudfront.net
@@ -1755,7 +1750,6 @@ d3v1lb83psg9di.cloudfront.net
 d3v3bqdndm4erx.cloudfront.net
 d3vebqdofhigrn.cloudfront.net
 d3vgkjyuhp91nc.cloudfront.net
-d3vk40ihlliju7.cloudfront.net
 d3vnm1492fpnm2.cloudfront.net
 d3vp85u5z4wlqf.cloudfront.net
 d3vpf6i51y286p.cloudfront.net
@@ -2122,9 +2116,7 @@ dp5qmbj8av6xf.cloudfront.net
 dp64mxip2za0c.cloudfront.net
 dp94m8xzwqsjk.cloudfront.net
 dpb3g4kqr8xz.cloudfront.net
-dpbfm6h358sh7.cloudfront.net
 dpd9yiocsyy6p.cloudfront.net
-dpena-fm-web-analytics.preview.developers.cloudflare.com
 dpeqm8xv96fuc.cloudfront.net
 dpirwgljl6cjp.cloudfront.net
 dpjf9a2rbjbvp.cloudfront.net
@@ -2278,7 +2270,6 @@ dztww0ddy4n2.cloudfront.net
 dzu5p9pd5q24b.cloudfront.net
 dzupi9b81okew.cloudfront.net
 dzv1ekshu2vbs.cloudfront.net
-dzvdhp56mgzue.cloudfront.net
 dzxcwfh7qvufz.cloudfront.net
 dzxr711a4yw31.cloudfront.net
 e77lmzbqou0n-a.akamaihd.net
@@ -2295,7 +2286,6 @@ eu-r-teams.events.data.microsoft.com
 eu-teams.events.data.microsoft.com
 eu-watsonc.events.data.microsoft.com
 eu.vortex-win.data.microsoft.com
-events-analytics.apple.com
 events-analytics.apple.com.akamaized.net
 events-sandbox.data.microsoft.com
 events.data.microsoft.com
@@ -2379,6 +2369,7 @@ measure.microsoft.com
 measure.office.com.akamaized.net
 mercury.akamaized.net
 metrics-config.icloud.com
+metrics-posts-api.global.ssl.fastly.net
 metrics.apple.com
 metrics.icloud.com
 microsoft.com
@@ -2421,7 +2412,6 @@ paypal.com
 performanceparameters.googleapis.com
 pf.events.data.microsoft.com
 phonesubmissions.apple.com
-piwik-bz.apple.com
 pixel-node-europosit-com.akamaized.net
 pixel-rtve.global.ssl.fastly.net
 play-services-telemetry.googleapis.com
@@ -2536,7 +2526,6 @@ supersonicads-a.akamaihd.net
 supportmetrics.apple.com
 survey.watson.microsoft.com
 t.paypal.com
-tagmanager.googleapis.com
 tapdaq-adverts.global.ssl.fastly.net
 tapjoycdn-a.akamaihd.net
 target.microsoft.com
