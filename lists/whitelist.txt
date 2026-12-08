@@ -42,6 +42,8 @@ alpha.telemetry.microsoft.com
 amplitude.map.fastly.net
 analytics.googleapis.com
 analytics.pstnhub.microsoft.com
+analytics.youtube.com
+analytics2-2-meride-tv.akamaized.net
 analytics2-3-meride-tv.akamaized.net
 analytics2-meride-tv.akamaized.net
 analyticsadmin.googleapis.com
@@ -486,6 +488,7 @@ d1mar6i7bkj1lr.cloudfront.net
 d1mbgf0ge24riu.cloudfront.net
 d1mbihpm2gncx7.cloudfront.net
 d1mcwmzol446xa.cloudfront.net
+d1mgcpums0qvsa.cloudfront.net
 d1mgu8uq9tc68.cloudfront.net
 d1mib12jcgwmnv.cloudfront.net
 d1mikxzr3lp4va.cloudfront.net
@@ -868,6 +871,7 @@ d2a4qm4se0se0m.cloudfront.net
 d2a80scaiwzqau.cloudfront.net
 d2a945og79nayl.cloudfront.net
 d2a99ncvgwfx20.cloudfront.net
+d2adpaynhf6x63.cloudfront.net
 d2allek1za3zyr.cloudfront.net
 d2au4l2o128joe.cloudfront.net
 d2b12e9gh7m9il.cloudfront.net
@@ -1171,7 +1175,6 @@ d2t953dxm5i0o5.cloudfront.net
 d2taktuuo4oqx.cloudfront.net
 d2tbszkvx1p56e.cloudfront.net
 d2tc1zttji8e3a.cloudfront.net
-d2te5kruq0pvbl.cloudfront.net
 d2te7d3w6eiv42.cloudfront.net
 d2tgfbvjf3q6hn.cloudfront.net
 d2tha2b8l1annb.cloudfront.net
@@ -1254,7 +1257,6 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
-d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
@@ -1330,7 +1332,6 @@ d33s3ffr7fotas.cloudfront.net
 d33u55zn5p3wfg.cloudfront.net
 d33vskbmxds8k1.cloudfront.net
 d33wwcok8lortz.cloudfront.net
-d3410ost8gg4o3.cloudfront.net
 d347nuc6bd1dvs.cloudfront.net
 d34cixo0lr52lw.cloudfront.net
 d34gjfm75zhp78.cloudfront.net
@@ -1750,6 +1751,7 @@ d3v1lb83psg9di.cloudfront.net
 d3v3bqdndm4erx.cloudfront.net
 d3vebqdofhigrn.cloudfront.net
 d3vgkjyuhp91nc.cloudfront.net
+d3vk40ihlliju7.cloudfront.net
 d3vnm1492fpnm2.cloudfront.net
 d3vp85u5z4wlqf.cloudfront.net
 d3vpf6i51y286p.cloudfront.net
@@ -1769,7 +1771,6 @@ d4ax0r5detcsu.cloudfront.net
 d4bt5tknhzghh.cloudfront.net
 d4bx2if8xmi89.cloudfront.net
 d4ebx5h0p80bx.cloudfront.net
-d4el4parm0zb3.cloudfront.net
 d4eqyxjqusvjj.cloudfront.net
 d4ngwggzm3w7j.cloudfront.net
 d58y3i8g62axh.cloudfront.net
@@ -1810,7 +1811,6 @@ d7tst6bnt99p2.cloudfront.net
 d7x5nblzs94me.cloudfront.net
 d81mfvml8p5ml.cloudfront.net
 d830x8j3o1b2k.cloudfront.net
-d88f3ym7dkyv7.cloudfront.net
 d8a69dni6x2i5.cloudfront.net
 d8bsqfpnw46ux.cloudfront.net
 d8c5y8fq3znwi.cloudfront.net
@@ -2055,7 +2055,6 @@ dm7gsepi27zsx.cloudfront.net
 dm7ii62qkhy9z.cloudfront.net
 dmc1acwvwny3.cloudfront.net
 dmdigbrzjbmso.cloudfront.net
-dmdj655uxuj8f.cloudfront.net
 dmeq7blex6x1u.cloudfront.net
 dmg0877nfcvqj.cloudfront.net
 dmkdtkad2jyb9.cloudfront.net
@@ -2117,6 +2116,7 @@ dp64mxip2za0c.cloudfront.net
 dp94m8xzwqsjk.cloudfront.net
 dpb3g4kqr8xz.cloudfront.net
 dpd9yiocsyy6p.cloudfront.net
+dpena-fm-web-analytics.preview.developers.cloudflare.com
 dpeqm8xv96fuc.cloudfront.net
 dpirwgljl6cjp.cloudfront.net
 dpjf9a2rbjbvp.cloudfront.net
@@ -2161,6 +2161,7 @@ ds8v3gllwhqrf.cloudfront.net
 dsb6jelx4yhln.cloudfront.net
 dsbahmgppc0j4.cloudfront.net
 dscex7u1h4a9a.cloudfront.net
+dscrutpyu4zff.cloudfront.net
 dsghhbqey6ytg.cloudfront.net
 dsh1ct2zrfakt.cloudfront.net
 dsh7ky7308k4b.cloudfront.net
@@ -2286,6 +2287,7 @@ eu-r-teams.events.data.microsoft.com
 eu-teams.events.data.microsoft.com
 eu-watsonc.events.data.microsoft.com
 eu.vortex-win.data.microsoft.com
+events-analytics.apple.com
 events-analytics.apple.com.akamaized.net
 events-sandbox.data.microsoft.com
 events.data.microsoft.com
@@ -2337,6 +2339,7 @@ ieonline.microsoft.com
 ieonlinews.microsoft.com
 imasdk.googleapis.com
 in-mobile.events.data.microsoft.com
+includemodal.global.ssl.fastly.net
 infinitedata-pa.googleapis.com
 ingest.sentry.io
 inmobisdk-a.akamaihd.net
@@ -2348,7 +2351,6 @@ jly24aw29n5m-a.akamaihd.net
 jnn-pa.googleapis.com
 jp-mobile.events.data.microsoft.com
 jsdelivr.net
-jy9xwwr6na98-a.akamaihd.net
 kmwatson.events.data.microsoft.com
 kmwatsonc.events.data.microsoft.com
 kmwatsonc.telemetry.microsoft.com
@@ -2412,6 +2414,7 @@ paypal.com
 performanceparameters.googleapis.com
 pf.events.data.microsoft.com
 phonesubmissions.apple.com
+piwik-bz.apple.com
 pixel-node-europosit-com.akamaized.net
 pixel-rtve.global.ssl.fastly.net
 play-services-telemetry.googleapis.com

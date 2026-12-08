@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:39:59.377039+00:00",
+  "generated_at": "2026-12-08T11:46:40.233075+00:00",
   "scoring": {
     "min_sources": 1,
     "max_entries": 290000,
@@ -9,13 +9,13 @@
   },
   "sources_total": 32,
   "sources_ok": 32,
-  "total_raw_lines": 1343407,
-  "unique_domains_after_parse": 559152,
-  "after_consensus_filter": 559152,
+  "total_raw_lines": 1359647,
+  "unique_domains_after_parse": 576473,
+  "after_consensus_filter": 576473,
   "blocklist_count": 290000,
-  "blocklist_cn_domains": 235936,
-  "blocklist_new_domains": 26286,
-  "whitelist_count": 2609,
+  "blocklist_cn_domains": 235242,
+  "blocklist_new_domains": 28038,
+  "whitelist_count": 2612,
   "top_20": [
     {
       "domain": "baidu.com",
@@ -196,21 +196,21 @@
     {
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "ok": true,
-      "domains": 198138,
+      "domains": 199637,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://small.oisd.nl/",
       "ok": true,
-      "domains": 63187,
+      "domains": 63624,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.plus.txt",
       "ok": true,
-      "domains": 232289,
+      "domains": 243399,
       "weight": 3.0,
       "region": "global"
     },
@@ -280,7 +280,7 @@
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "ok": true,
-      "domains": 52695,
+      "domains": 55869,
       "weight": 1.0,
       "region": "west"
     },
@@ -315,7 +315,7 @@
     {
       "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
       "ok": true,
-      "domains": 8403,
+      "domains": 8419,
       "weight": 2.0,
       "region": "cn"
     },
