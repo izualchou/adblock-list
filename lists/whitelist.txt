@@ -1581,6 +1581,7 @@ d3llu4686fshym.cloudfront.net
 d3ln1qrnwms3rd.cloudfront.net
 d3lppnezw695ey.cloudfront.net
 d3lqotgbn3npr.cloudfront.net
+d3ltremmfnj4zh.cloudfront.net
 d3lu45piikoyqh.cloudfront.net
 d3luypns9uh4a4.cloudfront.net
 d3lvir7538n0oi.cloudfront.net
@@ -1804,6 +1805,7 @@ d761erxl2qywg.cloudfront.net
 d7dza8s7j2am6.cloudfront.net
 d7gse3go4026a.cloudfront.net
 d7jpk19dne0nn.cloudfront.net
+d7oc8z3lu6svo.cloudfront.net
 d7oskmhnq7sot.cloudfront.net
 d7po8h5dek3wm.cloudfront.net
 d7t3qhxxipimh.cloudfront.net
