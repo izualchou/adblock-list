@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:13:05.015581+00:00",
+  "generated_at": "2026-12-11T16:15:04.028031+00:00",
   "scoring": {
     "min_sources": 1,
     "max_entries": 290000,
@@ -9,13 +9,13 @@
   },
   "sources_total": 32,
   "sources_ok": 32,
-  "total_raw_lines": 1376394,
-  "unique_domains_after_parse": 580073,
-  "after_consensus_filter": 580073,
+  "total_raw_lines": 1379337,
+  "unique_domains_after_parse": 582509,
+  "after_consensus_filter": 582509,
   "blocklist_count": 290000,
-  "blocklist_cn_domains": 234898,
-  "blocklist_new_domains": 34064,
-  "whitelist_count": 2609,
+  "blocklist_cn_domains": 224518,
+  "blocklist_new_domains": 34086,
+  "whitelist_count": 2606,
   "top_20": [
     {
       "domain": "baidu.com",
@@ -83,11 +83,11 @@
     },
     {
       "domain": "2345.com",
-      "freq": 6,
-      "weighted": 70.0,
+      "freq": 7,
+      "weighted": 73.0,
       "cn_hits": 33,
       "is_new": 0,
-      "score": 136.0
+      "score": 139.0
     },
     {
       "domain": "eastday.com",
@@ -196,28 +196,28 @@
     {
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "ok": true,
-      "domains": 200466,
+      "domains": 200889,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://small.oisd.nl/",
       "ok": true,
-      "domains": 62470,
+      "domains": 62701,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.plus.txt",
       "ok": true,
-      "domains": 246573,
+      "domains": 247379,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
       "ok": true,
-      "domains": 3570,
+      "domains": 3564,
       "weight": 2.0,
       "region": "west"
     },
@@ -280,7 +280,7 @@
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "ok": true,
-      "domains": 61429,
+      "domains": 61846,
       "weight": 1.0,
       "region": "west"
     },
@@ -294,7 +294,7 @@
     {
       "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
       "ok": true,
-      "domains": 2177,
+      "domains": 2174,
       "weight": 1.0,
       "region": "west"
     },
@@ -308,14 +308,14 @@
     {
       "url": "https://cdn.jsdelivr.net/gh/privacy-protection-tools/anti-AD@master/anti-ad-easylist.txt",
       "ok": true,
-      "domains": 94756,
+      "domains": 95827,
       "weight": 3.0,
       "region": "cn"
     },
     {
       "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
       "ok": true,
-      "domains": 8434,
+      "domains": 8440,
       "weight": 2.0,
       "region": "cn"
     },

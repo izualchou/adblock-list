@@ -124,7 +124,6 @@ confiant-integrations.global.ssl.fastly.net
 content-analyticsadmin.googleapis.com
 content-analyticsdata.googleapis.com
 content-analyticsreporting.googleapis.com
-content-partnersbadge-pa.googleapis.com
 corp.sts.microsoft.com
 corpext.msitadfs.glbdns2.microsoft.com
 couponcp-a.akamaihd.net
@@ -982,7 +981,6 @@ d2i4wzwe8j1np9.cloudfront.net
 d2i55s0cnk529c.cloudfront.net
 d2i5pngfrazn5t.cloudfront.net
 d2ibu2ug0mt5qp.cloudfront.net
-d2ichgn6omvugs.cloudfront.net
 d2idmzrhlqydr.cloudfront.net
 d2ieqaiwehnqqp.cloudfront.net
 d2ier523in7agz.cloudfront.net
@@ -1140,7 +1138,6 @@ d2r3rw91i5z1w9.cloudfront.net
 d2r44jb1nipto0.cloudfront.net
 d2r7zxxp94uuq9.cloudfront.net
 d2rd7z2m36o6ty.cloudfront.net
-d2ria90rzqh48t.cloudfront.net
 d2rnkf2kqy5m6h.cloudfront.net
 d2rp1k1dldbai6.cloudfront.net
 d2rseg7z47iaz3.cloudfront.net
