@@ -658,6 +658,7 @@ d1vguuq5efvsfq.cloudfront.net
 d1vi0y7mo94mcb.cloudfront.net
 d1vl8wytztdz.cloudfront.net
 d1voskqidohxxs.cloudfront.net
+d1voyiv1eh2vzr.cloudfront.net
 d1vqm5k0hezeau.cloudfront.net
 d1vrcwxei1aj0g.cloudfront.net
 d1vy7td57198sq.cloudfront.net
@@ -861,7 +862,6 @@ d29mhxfd390ueb.cloudfront.net
 d29mvmlv0uf9l3.cloudfront.net
 d29mxewlidfjg1.cloudfront.net
 d29qt51jeyi6xb.cloudfront.net
-d29xw0ra2h4o4u.cloudfront.net
 d2a0tn74luqqde.cloudfront.net
 d2a0wk9ahruyzx.cloudfront.net
 d2a4qm4se0se0m.cloudfront.net
@@ -878,7 +878,6 @@ d2b7n13v8adl6f.cloudfront.net
 d2bbq3twedfo2f.cloudfront.net
 d2bkkt3kqfmyo0.cloudfront.net
 d2bnxibecyz4h5.cloudfront.net
-d2brc35ftammet.cloudfront.net
 d2bs5vtcw2lxsv.cloudfront.net
 d2bvfdz3bljcfk.cloudfront.net
 d2bxqnokimz7h9.cloudfront.net
@@ -890,7 +889,6 @@ d2c4ylitp1qu24.cloudfront.net
 d2c7xlmseob604.cloudfront.net
 d2c8v52ll5s99u.cloudfront.net
 d2camyomzxmxme.cloudfront.net
-d2cas0mxlyrdip.cloudfront.net
 d2cek19ei8u7c4.cloudfront.net
 d2cgumzzqhgmdu.cloudfront.net
 d2cjo8xlt6fbwy.cloudfront.net
@@ -2351,12 +2349,12 @@ kmwatsonc.telemetry.microsoft.com
 launch.apple.com
 lbstatic-a.akamaihd.net
 lgforbes.akamaized.net
-llhls-aka.livetech.shopee.co.id.akamaized.net
-llhls-aka.livetech.shopee.co.th.akamaized.net
-llhls-aka.livetech.shopee.com.my.akamaized.net
-llhls-aka.livetech.shopee.ph.akamaized.net
-llhls-aka.livetech.shopee.tw.akamaized.net
-llhls-aka.livetech.shopee.vn.akamaized.net
+livetech.shopee.co.id.akamaized.net
+livetech.shopee.co.th.akamaized.net
+livetech.shopee.com.my.akamaized.net
+livetech.shopee.ph.akamaized.net
+livetech.shopee.tw.akamaized.net
+livetech.shopee.vn.akamaized.net
 location.microsoft.com
 logs.appsource.microsoft.com
 mdp-appconf-eu.heytapdl.com.akamaized.net
@@ -2365,7 +2363,6 @@ measure.microsoft.com
 measure.office.com.akamaized.net
 mercury.akamaized.net
 metrics-config.icloud.com
-metrics-posts-api.global.ssl.fastly.net
 metrics.apple.com
 metrics.icloud.com
 microsoft.com
