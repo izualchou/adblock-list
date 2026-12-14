@@ -980,6 +980,7 @@ d2i4wzwe8j1np9.cloudfront.net
 d2i55s0cnk529c.cloudfront.net
 d2i5pngfrazn5t.cloudfront.net
 d2ibu2ug0mt5qp.cloudfront.net
+d2ichgn6omvugs.cloudfront.net
 d2idmzrhlqydr.cloudfront.net
 d2ieqaiwehnqqp.cloudfront.net
 d2ier523in7agz.cloudfront.net
@@ -1247,6 +1248,7 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
+d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
@@ -2047,6 +2049,7 @@ dm7gsepi27zsx.cloudfront.net
 dm7ii62qkhy9z.cloudfront.net
 dmc1acwvwny3.cloudfront.net
 dmdigbrzjbmso.cloudfront.net
+dmdj655uxuj8f.cloudfront.net
 dmeq7blex6x1u.cloudfront.net
 dmg0877nfcvqj.cloudfront.net
 dmkdtkad2jyb9.cloudfront.net
@@ -2385,7 +2388,6 @@ noam.events.data.microsoft.com
 notes-analytics-events.apple.com
 notifications-ueeshp-pa.googleapis.com
 notifications.googleapis.com
-ntvaim-a.akamaized.net
 ntvcld-a.akamaihd.net
 nw-umwatson.events.data.microsoft.com
 o209266.ingest.us.sentry.io
