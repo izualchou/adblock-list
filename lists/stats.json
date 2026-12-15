@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:27:56.583919+00:00",
+  "generated_at": "2026-12-15T20:08:46.025518+00:00",
   "scoring": {
     "min_sources": 1,
     "max_entries": 290000,
@@ -9,13 +9,13 @@
   },
   "sources_total": 32,
   "sources_ok": 32,
-  "total_raw_lines": 1404871,
-  "unique_domains_after_parse": 581300,
-  "after_consensus_filter": 581300,
+  "total_raw_lines": 1411781,
+  "unique_domains_after_parse": 583709,
+  "after_consensus_filter": 583709,
   "blocklist_count": 290000,
-  "blocklist_cn_domains": 245471,
-  "blocklist_new_domains": 31836,
-  "whitelist_count": 2605,
+  "blocklist_cn_domains": 238415,
+  "blocklist_new_domains": 28578,
+  "whitelist_count": 2607,
   "top_20": [
     {
       "domain": "baidu.com",
@@ -189,28 +189,28 @@
     {
       "url": "https://adaway.org/hosts.txt",
       "ok": true,
-      "domains": 6512,
+      "domains": 6510,
       "weight": 2.0,
       "region": "global"
     },
     {
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "ok": true,
-      "domains": 202953,
+      "domains": 203765,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://small.oisd.nl/",
       "ok": true,
-      "domains": 63366,
+      "domains": 67068,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.plus.txt",
       "ok": true,
-      "domains": 248646,
+      "domains": 250333,
       "weight": 3.0,
       "region": "global"
     },
@@ -280,7 +280,7 @@
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "ok": true,
-      "domains": 60173,
+      "domains": 61680,
       "weight": 1.0,
       "region": "west"
     },
@@ -294,7 +294,7 @@
     {
       "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
       "ok": true,
-      "domains": 2166,
+      "domains": 2178,
       "weight": 1.0,
       "region": "west"
     },
@@ -308,14 +308,14 @@
     {
       "url": "https://cdn.jsdelivr.net/gh/privacy-protection-tools/anti-AD@master/anti-ad-easylist.txt",
       "ok": true,
-      "domains": 95827,
+      "domains": 94220,
       "weight": 3.0,
       "region": "cn"
     },
     {
       "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
       "ok": true,
-      "domains": 8465,
+      "domains": 8470,
       "weight": 2.0,
       "region": "cn"
     },
@@ -371,7 +371,7 @@
     {
       "url": "https://adrules.top/dns.txt",
       "ok": true,
-      "domains": 224681,
+      "domains": 225473,
       "weight": 3.0,
       "region": "cn"
     },
