@@ -851,7 +851,6 @@ d28wlxclbkz49x.cloudfront.net
 d28xpw6kh69p7p.cloudfront.net
 d28y0kgqlw9ulu.cloudfront.net
 d28y1vh96kr872.cloudfront.net
-d28zyuve5ft9dj.cloudfront.net
 d2906506rwyvg2.cloudfront.net
 d29bsjuqfmjd63.cloudfront.net
 d29dbajta0the9.cloudfront.net
@@ -1248,7 +1247,6 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
-d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
@@ -1322,7 +1320,6 @@ d33otidwg56k90.cloudfront.net
 d33s3ffr7fotas.cloudfront.net
 d33u55zn5p3wfg.cloudfront.net
 d33vskbmxds8k1.cloudfront.net
-d33wwcok8lortz.cloudfront.net
 d347nuc6bd1dvs.cloudfront.net
 d34cixo0lr52lw.cloudfront.net
 d34gjfm75zhp78.cloudfront.net
