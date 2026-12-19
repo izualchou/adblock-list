@@ -1247,7 +1247,6 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
-d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
@@ -2276,7 +2275,6 @@ eu-ic3.events.data.microsoft.com
 eu-mobile.events.data.microsoft.com
 eu-office.events.data.microsoft.com
 eu-r-mobile.events.data.microsoft.com
-eu-r-office.events.data.microsoft.com
 eu-r-teams.events.data.microsoft.com
 eu-teams.events.data.microsoft.com
 eu-watsonc.events.data.microsoft.com
