@@ -1577,7 +1577,6 @@ d3kd7yqlh5wy6d.cloudfront.net
 d3klfyy4pvmpzb.cloudfront.net
 d3kpkrgd3aj4o7.cloudfront.net
 d3ktcnc1w6pd1f.cloudfront.net
-d3kuse4dk8esyh.cloudfront.net
 d3kyk5bao1crtw.cloudfront.net
 d3l320urli0p1u.cloudfront.net
 d3l3lkinz3f56t.cloudfront.net
@@ -2438,6 +2437,7 @@ play-services-telemetry.googleapis.com
 pmdipads-a.akamaihd.net
 pnekru6pxrum-a.akamaihd.net
 prd-usw2-requestattribution-iad.apple.com
+preview-kmkonline.akamaized.net
 prod.appnexus.map.fastly.net
 protectsurf-a.akamaihd.net
 proxy-skadnetwork.apple.com
