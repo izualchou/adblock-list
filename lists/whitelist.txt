@@ -264,6 +264,7 @@ d185vdnhi9xfbl.cloudfront.net
 d188elxamt3utn.cloudfront.net
 d188m5xxcpvuue.cloudfront.net
 d18b5y9gp0lr93.cloudfront.net
+d18bi5wr7l445a.cloudfront.net
 d18e74vjvmvza1.cloudfront.net
 d18g6t7whf8ejf.cloudfront.net
 d18hqfm1ev805k.cloudfront.net
@@ -744,6 +745,7 @@ d20pfv8rjbr1n6.cloudfront.net
 d20tam5f2v19bf.cloudfront.net
 d20tk7ygz8ugsj.cloudfront.net
 d20vwa69zln1wj.cloudfront.net
+d210mxruddtl0f.cloudfront.net
 d213cc9tw38vai.cloudfront.net
 d219kvfj8xp5vh.cloudfront.net
 d21aw2xov4zz0i.cloudfront.net
@@ -804,6 +806,7 @@ d24luoisenoi7j.cloudfront.net
 d24lwiav9pbaw7.cloudfront.net
 d24n15hnbwhuhn.cloudfront.net
 d24o98uf90fo7r.cloudfront.net
+d24q9byeq1ve1q.cloudfront.net
 d24qbn28utpewb.cloudfront.net
 d24rtvkqjwgutp.cloudfront.net
 d24w6bsrhbeh9d.cloudfront.net
@@ -1337,6 +1340,7 @@ d33bakhpv0qxhf.cloudfront.net
 d33f51dyacx7bd.cloudfront.net
 d33fc9uy0cnxl9.cloudfront.net
 d33gmheck9s2xl.cloudfront.net
+d33nmundg46g9e.cloudfront.net
 d33nui33dvl0el.cloudfront.net
 d33otidwg56k90.cloudfront.net
 d33s3ffr7fotas.cloudfront.net
@@ -2578,6 +2582,7 @@ tracksp.cloudflare.com
 trial-eum-clientnsv4-s.akamaihd.net
 trial-eum-clienttons-s.akamaihd.net
 tvm-tv4-freewheel.akamaized.net
+u.hcaptcha.com
 ugcbrainient-a.akamaihd.net
 uk-mobile.events.data.microsoft.com
 umwatson.events.data.microsoft.com
