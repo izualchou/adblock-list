@@ -145,6 +145,7 @@ d10lumateci472.cloudfront.net
 d10lv7w3g0jvk9.cloudfront.net
 d10nkw6w2k1o10.cloudfront.net
 d10psrq44igbex.cloudfront.net
+d10sbd116h2zht.cloudfront.net
 d10vy5gom1ed53.cloudfront.net
 d10wfab8zt419p.cloudfront.net
 d10ydmitx7crxz.cloudfront.net
@@ -199,6 +200,7 @@ d13vul5n9pqibl.cloudfront.net
 d140sbu1b1m3h0.cloudfront.net
 d141wsrw9m4as6.cloudfront.net
 d142i1hxvwe38g.cloudfront.net
+d142xaskhyz56v.cloudfront.net
 d145ghnzqbsasr.cloudfront.net
 d147nolwbekx2b.cloudfront.net
 d147t1kg3swfdd.cloudfront.net
@@ -1014,7 +1016,6 @@ d2j9wbvtre3hpn.cloudfront.net
 d2jgbcah46jjed.cloudfront.net
 d2jgih9urxpa47.cloudfront.net
 d2jgp81mjwggyr.cloudfront.net
-d2jjzw81hqbuqv.cloudfront.net
 d2jn12r3o7an7z.cloudfront.net
 d2jp0uspx797vc.cloudfront.net
 d2jp87c2eoduan.cloudfront.net
@@ -1276,6 +1277,7 @@ d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
 d2zbrsgwxpxcye.cloudfront.net
 d2zcblk8m9mzq5.cloudfront.net
+d2zcpk7yfyf2dq.cloudfront.net
 d2zd0wa1vpt7j9.cloudfront.net
 d2zf5gu5e5mp87.cloudfront.net
 d2zh7okxrw0ix.cloudfront.net
@@ -2226,7 +2228,6 @@ duiwcg72w56ze.cloudfront.net
 dupcczkfziyd3.cloudfront.net
 duqamtr9ifv5t.cloudfront.net
 duu8lzqdm8tsz.cloudfront.net
-duube1y6ojsji.cloudfront.net
 duuytoqss3gu4.cloudfront.net
 duvkog4eyegl0.cloudfront.net
 duy1ol4n1csnp.cloudfront.net
@@ -2385,12 +2386,6 @@ kmwatsonc.telemetry.microsoft.com
 launch.apple.com
 lbstatic-a.akamaihd.net
 lgforbes.akamaized.net
-livetech.shopee.co.id.akamaized.net
-livetech.shopee.co.th.akamaized.net
-livetech.shopee.com.my.akamaized.net
-livetech.shopee.ph.akamaized.net
-livetech.shopee.tw.akamaized.net
-livetech.shopee.vn.akamaized.net
 location.microsoft.com
 logs.appsource.microsoft.com
 mdp-appconf-eu.heytapdl.com.akamaized.net

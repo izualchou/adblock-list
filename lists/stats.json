@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:31:56.938755+00:00",
+  "generated_at": "2026-12-26T07:06:18.760376+00:00",
   "scoring": {
     "min_sources": 1,
     "max_entries": 290000,
@@ -9,13 +9,13 @@
   },
   "sources_total": 32,
   "sources_ok": 32,
-  "total_raw_lines": 1450164,
-  "unique_domains_after_parse": 584588,
-  "after_consensus_filter": 584588,
+  "total_raw_lines": 1450496,
+  "unique_domains_after_parse": 585287,
+  "after_consensus_filter": 585287,
   "blocklist_count": 290000,
-  "blocklist_cn_domains": 241773,
-  "blocklist_new_domains": 23463,
-  "whitelist_count": 2640,
+  "blocklist_cn_domains": 248361,
+  "blocklist_new_domains": 24220,
+  "whitelist_count": 2635,
   "top_20": [
     {
       "domain": "baidu.com",
@@ -196,49 +196,49 @@
     {
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "ok": true,
-      "domains": 206921,
+      "domains": 206513,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://small.oisd.nl/",
       "ok": true,
-      "domains": 67976,
+      "domains": 68245,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.plus.txt",
       "ok": true,
-      "domains": 268849,
+      "domains": 268832,
       "weight": 3.0,
       "region": "global"
     },
     {
       "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
       "ok": true,
-      "domains": 3569,
+      "domains": 3560,
       "weight": 2.0,
       "region": "west"
     },
     {
       "url": "https://v.firebog.net/hosts/Easylist.txt",
       "ok": true,
-      "domains": 49285,
+      "domains": 50031,
       "weight": 2.0,
       "region": "west"
     },
     {
       "url": "https://v.firebog.net/hosts/Easyprivacy.txt",
       "ok": true,
-      "domains": 43517,
+      "domains": 43555,
       "weight": 2.0,
       "region": "west"
     },
     {
       "url": "https://v.firebog.net/hosts/AdguardDNS.txt",
       "ok": true,
-      "domains": 206433,
+      "domains": 206904,
       "weight": 2.0,
       "region": "west"
     },
@@ -280,7 +280,7 @@
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "ok": true,
-      "domains": 53863,
+      "domains": 53216,
       "weight": 1.0,
       "region": "west"
     },
@@ -294,7 +294,7 @@
     {
       "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
       "ok": true,
-      "domains": 2153,
+      "domains": 2155,
       "weight": 1.0,
       "region": "west"
     },
@@ -315,7 +315,7 @@
     {
       "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
       "ok": true,
-      "domains": 8191,
+      "domains": 8200,
       "weight": 2.0,
       "region": "cn"
     },
@@ -350,7 +350,7 @@
     {
       "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
       "ok": true,
-      "domains": 960,
+      "domains": 974,
       "weight": 2.0,
       "region": "cn"
     },
@@ -371,7 +371,7 @@
     {
       "url": "https://adrules.top/dns.txt",
       "ok": true,
-      "domains": 228748,
+      "domains": 228608,
       "weight": 3.0,
       "region": "cn"
     },
