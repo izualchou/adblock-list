@@ -231,7 +231,6 @@ d15n68k9x054qg.cloudfront.net
 d15r06k2ko210l.cloudfront.net
 d15skjf5hy9xr6.cloudfront.net
 d15vhmibcc0gzr.cloudfront.net
-d15voiknbupdf5.cloudfront.net
 d15yg5thi9b6xv.cloudfront.net
 d160mt023h8h3d.cloudfront.net
 d162h6x3rxav67.cloudfront.net
@@ -333,6 +332,7 @@ d1bf1sb7ks8ojo.cloudfront.net
 d1bi6hxlc51jjw.cloudfront.net
 d1bioqbsunwnrb.cloudfront.net
 d1bkis4ydqgspg.cloudfront.net
+d1bl11pgu3tw3h.cloudfront.net
 d1bl8bfaqefxg9.cloudfront.net
 d1boik8k1ctool.cloudfront.net
 d1bxh8uas1mnw7.cloudfront.net
@@ -787,7 +787,6 @@ d23d7sc86jmil5.cloudfront.net
 d23guct4biwna6.cloudfront.net
 d23h3o5tkgytgm.cloudfront.net
 d23i0h7d50duv0.cloudfront.net
-d23jrpblg62jtb.cloudfront.net
 d23p9gffjvre9v.cloudfront.net
 d23pdhuxarn9w2.cloudfront.net
 d23poh9wsma6va.cloudfront.net
@@ -997,7 +996,6 @@ d2i4wzwe8j1np9.cloudfront.net
 d2i55s0cnk529c.cloudfront.net
 d2i5pngfrazn5t.cloudfront.net
 d2ibu2ug0mt5qp.cloudfront.net
-d2ichgn6omvugs.cloudfront.net
 d2idmzrhlqydr.cloudfront.net
 d2ieqaiwehnqqp.cloudfront.net
 d2ier523in7agz.cloudfront.net
@@ -1271,13 +1269,11 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
-d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
 d2zbrsgwxpxcye.cloudfront.net
 d2zcblk8m9mzq5.cloudfront.net
-d2zcpk7yfyf2dq.cloudfront.net
 d2zd0wa1vpt7j9.cloudfront.net
 d2zf5gu5e5mp87.cloudfront.net
 d2zh7okxrw0ix.cloudfront.net
@@ -1522,6 +1518,7 @@ d3f4nuq5dskrej.cloudfront.net
 d3f4u3khr0ycep.cloudfront.net
 d3f57yjqilgssy.cloudfront.net
 d3f5pyioow99x0.cloudfront.net
+d3fdp2ho8z9fyl.cloudfront.net
 d3ff60r8himt67.cloudfront.net
 d3fkv551xkjrmm.cloudfront.net
 d3flai6f7brtcx.cloudfront.net
@@ -1618,7 +1615,6 @@ d3mcf0n3hvvfk4.cloudfront.net
 d3mdyclpvuvy77.cloudfront.net
 d3mjsomixevyw7.cloudfront.net
 d3mlfyygrfdi2i.cloudfront.net
-d3mljd9vq1hfti.cloudfront.net
 d3mq5i5bxc3hns.cloudfront.net
 d3mqyj199tigh.cloudfront.net
 d3mr7y154d2qg5.cloudfront.net
@@ -1649,6 +1645,7 @@ d3o9njeb29ydop.cloudfront.net
 d3oep4gb91kpuv.cloudfront.net
 d3og8t183i1vbg.cloudfront.net
 d3ohee25hhsn8j.cloudfront.net
+d3ojfshdw1hp8b.cloudfront.net
 d3oltyb66oj2v8.cloudfront.net
 d3oodlxb1rw3kg.cloudfront.net
 d3op2vgjk53ps1.cloudfront.net
@@ -1709,6 +1706,7 @@ d3qxef4rp70elm.cloudfront.net
 d3qxwzhswv93jk.cloudfront.net
 d3qygewatvuv28.cloudfront.net
 d3qyjzkrkuj7me.cloudfront.net
+d3qz54uw3vi4mp.cloudfront.net
 d3qztsm17pgxue.cloudfront.net
 d3r0u2xnhlwr0a.cloudfront.net
 d3r6awv9ysiyn4.cloudfront.net
@@ -1823,6 +1821,7 @@ d6swopgiplmy0.cloudfront.net
 d6wzv57amlrv3.cloudfront.net
 d6z72aalekwc3.cloudfront.net
 d7016uqa4s0lw.cloudfront.net
+d70shl7vidtft.cloudfront.net
 d75473yaw6af4.cloudfront.net
 d761erxl2qywg.cloudfront.net
 d7b4oen68ez9x.cloudfront.net
@@ -1856,7 +1855,9 @@ d8yw4927nnimu.cloudfront.net
 d90z5o386dhs7.cloudfront.net
 d91i6bsb0ef59.cloudfront.net
 d94qwxh6czci4.cloudfront.net
+d952cmcgwqsjf.cloudfront.net
 d985a9d2clzq5.cloudfront.net
+d99xz3flubf0x.cloudfront.net
 d9b5gfwt6p05u.cloudfront.net
 d9c5dterekrjd.cloudfront.net
 d9cshxmf0qazr.cloudfront.net
@@ -2304,6 +2305,7 @@ dzvdhp56mgzue.cloudfront.net
 dzxcwfh7qvufz.cloudfront.net
 dzxr711a4yw31.cloudfront.net
 e77lmzbqou0n-a.akamaihd.net
+edge-errors.stripe.com
 edgeoffer.microsoft.com
 email.microsoft.com
 emea.events.data.microsoft.com
@@ -2368,6 +2370,7 @@ ieonline.microsoft.com
 ieonlinews.microsoft.com
 imasdk.googleapis.com
 in-mobile.events.data.microsoft.com
+includemodal.global.ssl.fastly.net
 infinitedata-pa.googleapis.com
 ingest.sentry.io
 inmobisdk-a.akamaihd.net
@@ -2624,8 +2627,6 @@ win8.ipv6.microsoft.com
 windowsupdate.com
 wkxppshj-qx.global.ssl.fastly.net
 www.bingads.microsoft.com
-www.d15voiknbupdf5.cloudfront.net
-www.d1t0y44clmni6x.cloudfront.net
 www.d37zr0io1n6err.cloudfront.net
 www.youtube.com
 xgapromomanager-pa.googleapis.com
