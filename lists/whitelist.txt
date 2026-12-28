@@ -787,6 +787,7 @@ d23d7sc86jmil5.cloudfront.net
 d23guct4biwna6.cloudfront.net
 d23h3o5tkgytgm.cloudfront.net
 d23i0h7d50duv0.cloudfront.net
+d23jrpblg62jtb.cloudfront.net
 d23p9gffjvre9v.cloudfront.net
 d23pdhuxarn9w2.cloudfront.net
 d23poh9wsma6va.cloudfront.net
@@ -2146,6 +2147,7 @@ dp5qmbj8av6xf.cloudfront.net
 dp64mxip2za0c.cloudfront.net
 dp94m8xzwqsjk.cloudfront.net
 dpb3g4kqr8xz.cloudfront.net
+dpbfm6h358sh7.cloudfront.net
 dpd9yiocsyy6p.cloudfront.net
 dpena-fm-web-analytics.preview.developers.cloudflare.com
 dpeqm8xv96fuc.cloudfront.net
@@ -2417,7 +2419,6 @@ news.iadsdk.apple.com
 ninja.akamaized.net
 noam.events.data.microsoft.com
 notes-analytics-events.apple.com
-ntvaim-a.akamaized.net
 ntvcld-a.akamaihd.net
 nw-umwatson.events.data.microsoft.com
 o209266.ingest.us.sentry.io
