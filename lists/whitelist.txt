@@ -161,6 +161,7 @@ d11ga0or3njg1c.cloudfront.net
 d11hjbdxxtogg5.cloudfront.net
 d11kp34sgosvfa.cloudfront.net
 d11lt3e1lizkg0.cloudfront.net
+d11ml4ewlw19u8.cloudfront.net
 d11p7gi4d9x2s0.cloudfront.net
 d11qytb9x1vnrm.cloudfront.net
 d11tldh9zr4z08.cloudfront.net
@@ -216,6 +217,7 @@ d14pwugcs00a42.cloudfront.net
 d14qd3he45186l.cloudfront.net
 d14x46ho6sn9yf.cloudfront.net
 d14zhsq5aop7ap.cloudfront.net
+d152ue685qk6oa.cloudfront.net
 d153rqv8na4vs.cloudfront.net
 d154nw1c88j0q6.cloudfront.net
 d15bcy38hlba76.cloudfront.net
@@ -246,6 +248,7 @@ d16vrz45pe7l8i.cloudfront.net
 d172q3toj7w1md.cloudfront.net
 d1733r3id7jrw5.cloudfront.net
 d173vboxjdq5zh.cloudfront.net
+d173x1ecxzk97t.cloudfront.net
 d175dtblugd1dn.cloudfront.net
 d17757b88bjr2y.cloudfront.net
 d179kwmlpc4o47.cloudfront.net
@@ -672,7 +675,6 @@ d1vguuq5efvsfq.cloudfront.net
 d1vi0y7mo94mcb.cloudfront.net
 d1vl8wytztdz.cloudfront.net
 d1voskqidohxxs.cloudfront.net
-d1voyiv1eh2vzr.cloudfront.net
 d1vqm5k0hezeau.cloudfront.net
 d1vrcwxei1aj0g.cloudfront.net
 d1vy7td57198sq.cloudfront.net
@@ -747,7 +749,6 @@ d20pfv8rjbr1n6.cloudfront.net
 d20tam5f2v19bf.cloudfront.net
 d20tk7ygz8ugsj.cloudfront.net
 d20vwa69zln1wj.cloudfront.net
-d210mxruddtl0f.cloudfront.net
 d213cc9tw38vai.cloudfront.net
 d219kvfj8xp5vh.cloudfront.net
 d21aw2xov4zz0i.cloudfront.net
@@ -997,6 +998,7 @@ d2i4wzwe8j1np9.cloudfront.net
 d2i55s0cnk529c.cloudfront.net
 d2i5pngfrazn5t.cloudfront.net
 d2ibu2ug0mt5qp.cloudfront.net
+d2ichgn6omvugs.cloudfront.net
 d2idmzrhlqydr.cloudfront.net
 d2ieqaiwehnqqp.cloudfront.net
 d2ier523in7agz.cloudfront.net
@@ -1114,9 +1116,11 @@ d2oouw5449k1qr.cloudfront.net
 d2osk0po1oybwz.cloudfront.net
 d2ov8ip31qpxly.cloudfront.net
 d2ovgc4ipdt6us.cloudfront.net
+d2owygzutcldbs.cloudfront.net
 d2ox6x0y9xhicd.cloudfront.net
 d2oxs0429n9gfd.cloudfront.net
 d2oy22m6xey08r.cloudfront.net
+d2ozkoudu4851u.cloudfront.net
 d2p0a1tiodf9z9.cloudfront.net
 d2p3vqj5z5rdwv.cloudfront.net
 d2p3zdq8vjvnxd.cloudfront.net
@@ -1210,6 +1214,7 @@ d2uy8iq3fi50kh.cloudfront.net
 d2uyi99y1mkn17.cloudfront.net
 d2uzayf7r4rh08.cloudfront.net
 d2v02itv0y9u9t.cloudfront.net
+d2v0eihtpm87uj.cloudfront.net
 d2v1eccllptgg1.cloudfront.net
 d2v3ds9n0260ed.cloudfront.net
 d2v4wf9my00msd.cloudfront.net
@@ -1270,6 +1275,7 @@ d2yyd1h5u9mauk.cloudfront.net
 d2yzlvmgs67bxt.cloudfront.net
 d2z0bn1jv8xwtk.cloudfront.net
 d2z0gqc8sv0l7p.cloudfront.net
+d2z0twhaibasxg.cloudfront.net
 d2z51a9spn09cw.cloudfront.net
 d2zah9y47r7bi2.cloudfront.net
 d2zbpgxs57sg1k.cloudfront.net
@@ -1339,7 +1345,6 @@ d33bakhpv0qxhf.cloudfront.net
 d33f51dyacx7bd.cloudfront.net
 d33fc9uy0cnxl9.cloudfront.net
 d33gmheck9s2xl.cloudfront.net
-d33nmundg46g9e.cloudfront.net
 d33nui33dvl0el.cloudfront.net
 d33otidwg56k90.cloudfront.net
 d33s3ffr7fotas.cloudfront.net
@@ -1418,6 +1423,7 @@ d38nbbai6u794i.cloudfront.net
 d38psrni17bvxu.cloudfront.net
 d38rrxgee6j9l3.cloudfront.net
 d38xvr37kwwhcm.cloudfront.net
+d38y0so7hw8b5i.cloudfront.net
 d390icj1ta4x0p.cloudfront.net
 d39619tdxn6mhj.cloudfront.net
 d396osuty6rfec.cloudfront.net
@@ -1452,6 +1458,7 @@ d3b2hhehkqd158.cloudfront.net
 d3b4u8mwtkp9dd.cloudfront.net
 d3banl4fzuxsjl.cloudfront.net
 d3bbyfw7v2aifi.cloudfront.net
+d3bdcfosvdhfbo.cloudfront.net
 d3beefy8kd1pr7.cloudfront.net
 d3bfricg2zhkdf.cloudfront.net
 d3bj8nkfly20uo.cloudfront.net
@@ -1474,7 +1481,6 @@ d3ciks47fhh9wv.cloudfront.net
 d3cjfvbj2wtj5n.cloudfront.net
 d3cl0ipbob7kki.cloudfront.net
 d3cl7ldsgbm5qu.cloudfront.net
-d3clybje3sun07.cloudfront.net
 d3cod80thn7qnd.cloudfront.net
 d3codndcrka2un.cloudfront.net
 d3cpib6kv2rja7.cloudfront.net
@@ -1767,6 +1773,7 @@ d3ugwbjwrb0qbd.cloudfront.net
 d3uj0uhi43axgb.cloudfront.net
 d3ujids68p6xmq.cloudfront.net
 d3uqm14ppr8tkw.cloudfront.net
+d3utfp7z3lprg5.cloudfront.net
 d3uvwdhukmp6v9.cloudfront.net
 d3uvwl4wtkgzo1.cloudfront.net
 d3v1lb83psg9di.cloudfront.net
@@ -1793,7 +1800,6 @@ d4ax0r5detcsu.cloudfront.net
 d4bt5tknhzghh.cloudfront.net
 d4bx2if8xmi89.cloudfront.net
 d4ebx5h0p80bx.cloudfront.net
-d4el4parm0zb3.cloudfront.net
 d4eqyxjqusvjj.cloudfront.net
 d4ngwggzm3w7j.cloudfront.net
 d58y3i8g62axh.cloudfront.net
@@ -1908,6 +1914,7 @@ dbcdqp72lzmvj.cloudfront.net
 dbfu2bd09j3ln.cloudfront.net
 dbfukofby5ycr.cloudfront.net
 dbfv8ylr8ykfg.cloudfront.net
+dbha1b985vyfm.cloudfront.net
 dbn3wu0k6poiv.cloudfront.net
 dbrpevozgux5y.cloudfront.net
 dbujksp6lhljo.cloudfront.net
@@ -1943,6 +1950,7 @@ ddvbjehruuj5y.cloudfront.net
 ddvfoj5yrl2oi.cloudfront.net
 ddxwjtou7avz0.cloudfront.net
 ddzswov1e84sp.cloudfront.net
+ddzuuyx7zj81k.cloudfront.net
 de2nsnw1i3egd.cloudfront.net
 de3hzpms0kfq9.cloudfront.net
 de5zarwna0j2q.cloudfront.net
@@ -2046,6 +2054,8 @@ djz9es32qen64.cloudfront.net
 dk45agakx3yfl.cloudfront.net
 dk4w74mt6naf3.cloudfront.net
 dk57sacpbi4by.cloudfront.net
+dk5rqj5mxryik.cloudfront.net
+dk8ppttyqe644.cloudfront.net
 dk9ps7goqoeef.cloudfront.net
 dkbogvpt0vowq.cloudfront.net
 dkgp834o9n8xl.cloudfront.net
@@ -2086,9 +2096,9 @@ dm7gsepi27zsx.cloudfront.net
 dm7ii62qkhy9z.cloudfront.net
 dmc1acwvwny3.cloudfront.net
 dmdigbrzjbmso.cloudfront.net
-dmdj655uxuj8f.cloudfront.net
 dmeq7blex6x1u.cloudfront.net
 dmg0877nfcvqj.cloudfront.net
+dmium9peru5fr.cloudfront.net
 dmkdtkad2jyb9.cloudfront.net
 dmmzkfd82wayn.cloudfront.net
 dms7yqhyczmjt.cloudfront.net
@@ -2135,7 +2145,6 @@ doh.dns.apple.com
 doinntz6jwzoh.cloudfront.net
 dojx47ab4dyxi.cloudfront.net
 dojy0dg181308.cloudfront.net
-dokl0y9joez4p.cloudfront.net
 dokzl8xhmt1x7.cloudfront.net
 doo6pwib3qngu.cloudfront.net
 doo9gpa5xdov2.cloudfront.net
@@ -2171,6 +2180,7 @@ dqv45r33u0ltv.cloudfront.net
 dqvpww3nzoeeq.cloudfront.net
 dr3fr5q4g2ul9.cloudfront.net
 dr3k6qonw2kee.cloudfront.net
+dr4qe3ddw9y32.cloudfront.net
 dr6su5ow3i7eo.cloudfront.net
 dr6vcclmzwk74.cloudfront.net
 dr8pk6ovub897.cloudfront.net
@@ -2360,6 +2370,7 @@ hdsrc-a.akamaihd.net
 hesads.akamaized.net
 i.paypal.com
 i1.services.social.microsoft.com
+i58f04b00-ds-aksb-a.akamaihd.net
 iad.apple.com
 iadcontent.apple.com
 iadmoo.apple.com
@@ -2398,6 +2409,7 @@ mdp-appconf-euex.heytapdl.com.akamaized.net
 measure.microsoft.com
 measure.office.com.akamaized.net
 mercury.akamaized.net
+metric.ads.microsoft.com
 metrics-config.icloud.com
 metrics.apple.com
 metrics.icloud.com
@@ -2597,7 +2609,6 @@ uz-analysis.akamaized.net
 v10.vortex-win.data.microsoft.com
 v10c.events.data.microsoft.com
 v20.vortex-win.data.microsoft.com
-vessel-metrics-ingest.g.apple.com
 vkcdnservice.appspot.com.storage.googleapis.com
 vop-yahoo.akamaized.net
 vortex-sandbox.data.microsoft.com
