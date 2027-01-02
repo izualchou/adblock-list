@@ -14,4 +14,4 @@
 - domains.csv（带表头，供 AdGuard/Pi-hole 等工具或自行分片导入）: https://raw.githubusercontent.com/izualchou/adblock-list/main/lists/domains.csv
 - stats.json（构建统计）: https://raw.githubusercontent.com/izualchou/adblock-list/main/lists/stats.json
 
-更新时间（UTC）：2027-01-01 07:59:41
+更新时间（UTC）：2027-01-02 07:38:21
